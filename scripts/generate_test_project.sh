@@ -19,7 +19,7 @@ text="$(cat <<'EOF'
     git:
       url: https://github.com/parakey-ab/parakey-sdk-flutter.git
       path: packages/parakey_sdk_flutter
-      ref: 1.1.0
+      ref: 1.1.1
 EOF
 )"
 echo_green "$text"

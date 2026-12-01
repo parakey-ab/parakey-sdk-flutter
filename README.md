@@ -4,7 +4,7 @@ The Parakey SDK allows your users to access features of the Parakey ecosystem wi
 
 ## Requirements
 
-Minimum required Flutter version: `3.44`
+Minimum required Flutter version: `3.44.2`
 
 ## Installation
 
@@ -14,7 +14,7 @@ dependencies:
     git:
       url: https://github.com/parakey-ab/parakey-sdk-flutter.git
       path: packages/parakey_sdk_flutter
-      ref: 1.1.0
+      ref: 1.1.1
 ```
 
 ## Documentation
